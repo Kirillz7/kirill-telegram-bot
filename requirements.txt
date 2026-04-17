@@ -1,0 +1,5 @@
+aiogram>=3.13.0
+python-dotenv>=1.0.0
+apscheduler>=3.10.0    # для фоновых задач
+pandas>=2.0.0          # для экспорта в CSV (можно обойтись без него, но с ним проще)
+google-generativeai>=0.8.0
